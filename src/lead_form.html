@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>CRM-ClientFlow: Регистрация лида</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .form-container { max-width: 400px; padding: 20px; border: 1px solid #ccc; border-radius: 5px; }
+        label { display: block; margin-top: 10px; font-weight: bold; }
+        input, select { width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; }
+        button { margin-top: 15px; padding: 10px 15px; background-color: #28a745; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Первое касание: Регистрация нового лида</h1>
+    <div class="form-container">
+        <form action="/api/leads" method="POST">
+            <label for="name">Имя клиента:</label>
+            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+            
+            <label for="phone">Телефон:</label>
+            <input type="tel" id="phone" name="phone" placeholder="+79001234567" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="client@example.com">
+            
+            <label for="source">Источник обращения:</label>
+            <select id="source" name="source">
+                <option value="site">Сайт</option>
+                <option value="call">Входящий звонок</option>
+                <option value="social">Социальные сети</option>
+            </select>
+            
+            <button type="submit">Сохранить лид</button>
+        </form>
+    </div>
+</body>
+</html>
