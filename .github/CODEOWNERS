@@ -2,10 +2,10 @@
 # Определяет владельцев кода для различных частей репозитория
 
 # Документация и ТЗ - отвечают Аналитик и Архитектор
-docs/ @analytic-team @architect-team
+docs/ @zhayvoronOV
 
 # Исходный код - отвечают разработчики
-src/ @dev-team
+src/ @zhayvoronOV
 
 # Тесты - отвечают QA инженеры
-tests/ @qa-team
+tests/ @zhayvoronOV
